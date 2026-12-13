@@ -1,5 +1,7 @@
 # Tidebreak Deeps
 
+![best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
+
 A turn-based tactics skirmish on a drowned reef, built for make.fun's
 "best turn-based tactics game" bounty ($100 USDC, top 50 places).
 
