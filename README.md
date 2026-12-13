@@ -1,9 +1,11 @@
 # Tidebreak Deeps
 
-![best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/ajikaka77/tidebreak-deeps-v2/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/ajikaka77/tidebreak-deeps-v2/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A turn-based tactics skirmish on a drowned reef, built for make.fun's
-"best turn-based tactics game" bounty ($100 USDC, top 50 places).
+["best turn-based tactics game" bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) ($100 USDC, top 50 places).
 
 A warden squad holds the reef against the Voidspawn on a 12x8 tide grid.
 
